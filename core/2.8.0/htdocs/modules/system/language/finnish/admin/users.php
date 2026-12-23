@@ -148,3 +148,6 @@ define('_AM_SYSTEM_USERS_USERSFOUND', '%s käyttäjä(ä) löytyi');
 
 //2.7.4
 define('_AM_SYSTEM_USERS_NO_SUCH_USER', 'Käyttäjää ei löydy');
+
+// ---- scaffolded for [finnish] from english/htdocs/modules/system/language/english/admin/users.php ----
+define('_AM_SYSTEM_USERS_INVALID_EMAIL', 'Sähköpostiosoite ei kelpaa');

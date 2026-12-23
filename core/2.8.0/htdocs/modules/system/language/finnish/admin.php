@@ -70,3 +70,7 @@ define('_AM_SYSTEM_USAGE', 'Käyttö');
 define('_AM_SYSTEM_ACTIVE', 'Aktiivinen');
 define('_AM_SYSTEM_MENUS', 'Valikot');
 define('_AM_SYSTEM_MENUS_DESC', 'Hallitse sivuston navigointivalikoita');
+
+// XOOPS 2.8.0
+define('_AM_SYSTEM_LANGUAGES', 'Kielet');
+define('_AM_SYSTEM_LANGUAGES_DESC', 'Hallitse asennettuja käyttöliittymän kieliasetuksia, kielipakettien tilaa ja sivuston omia käännöksiä.');

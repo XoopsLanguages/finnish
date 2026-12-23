@@ -63,3 +63,7 @@ define('_AM_SYSTEM_MAINTENANCE_CHOICE2', 'Tarkista taulu(t)');
 define('_AM_SYSTEM_MAINTENANCE_CHOICE4', 'Analysoi taulu(t)');
 define('_AM_SYSTEM_MAINTENANCE_DUMP_RECORDS', 'tietue(et)');
 define('_AM_SYSTEM_MAINTENANCE_CHOICE1', 'Optimoi taulu(t)');
+
+// ---- scaffolded for [finnish] from english/htdocs/modules/system/language/english/admin/maintenance.php ----
+define('_AM_SYSTEM_MAINTENANCE_DUMP_DIR_UNSAFE', 'Vedoskansiota ei voitu luoda tai suojata, joten vedosta ei kirjoitettu.');
+define('_AM_SYSTEM_MAINTENANCE_DUMP_CHMOD_FAILED', 'Vedos kirjoitettiin, mutta sen oikeuksia ei voitu rajoittaa vain omistajalle (0600). Tarkista tiedosto, ennen kuin jätät sen palvelimelle.');

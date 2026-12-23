@@ -56,3 +56,9 @@ define('_OXYGEN_HELP_DESC_3', 'Jos tarvitset lisää apua ja tietoa XOOPS:n käy
 
 //2.7.0
 define('_OXYGEN_COMPOSER_PACKAGES', 'Composer-paketit');
+
+// ---- scaffolded for [finnish] from english/htdocs/modules/system/themes/transition/language/english/admin.php ----
+define('_OXYGEN_EDITORS', 'Editorit');
+define('_OXYGEN_DARK_MODE', 'Tumma tila');
+define('_OXYGEN_COMPOSER_ADVISORIES_NONE', 'Mikään julkaistu tietoturvatiedote ei koske asennettua versiota (tarkistettu Packagistilla).');
+define('_OXYGEN_COMPOSER_ADVISORIES_UNAVAILABLE', 'Tietoturvatiedotteiden tarkistus ei ole käytettävissä.');

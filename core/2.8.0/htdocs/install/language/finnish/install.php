@@ -208,3 +208,12 @@ define('_WEBSITE_CENSOR_REPLACE', 'HUPS');
 // 2.7.1
 define('MISSING_REQUIRED_EXTENSIONS', 'Required PHP extensions are missing');
 define('MISSING_REQUIRED_EXTENSIONS_MSG', 'XOOPS cannot be installed because the following mandatory PHP extension(s) are not available: %s. Enable them in your PHP configuration (php.ini) and restart your web server, then reload this page.');
+
+// ---- scaffolded for [finnish] from english/htdocs/install/language/english/install.php ----
+define('ADMIN_SHOW_PASSWORDS', 'Näytä salasanat');
+define('ADMIN_HIDE_PASSWORDS', 'Piilota salasanat');
+define('ERR_PASSWORD_CHARACTER', 'Salasana sisältää merkin, jota ei voi käyttää.');
+define('TOGGLE_NAVIGATION', 'Näytä tai piilota navigointi');
+
+// XOOPS 2.8.0
+define('ERR_LIBRARIES_NOT_INSTALLED', 'XOOPS-kirjastoja ei ole asennettu tähän kansioon: vendor/autoload.php tai XMF-kirjasto puuttuu. Käytä julkaisupakettia, joka sisältää ne, tai suorita "composer install" lähdekoodin juurikansiossa.');

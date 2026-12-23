@@ -311,3 +311,33 @@ define('_MD_AM_TWOFACTORMODE', 'Kaksivaiheinen tunnistautuminen');
 define('_MD_AM_TWOFACTORMODEDSC', 'Pois keskeyttää jokaisen toisen tekijän tarkistuksen säilyttäen kunkin jäsenen rekisteröinnin. Valinnainen antaa jäsenten rekisteröidä todennussovelluksen tai sähköpostikoodit, ja tarkistaa jo rekisteröityneet jäsenet.');
 define('_MD_AM_TWOFACTORMODE_OFF', 'Pois (keskeytetty)');
 define('_MD_AM_TWOFACTORMODE_OPTIONAL', 'Valinnainen');
+
+// ---- scaffolded for [finnish] from english/htdocs/modules/system/language/english/admin/preferences.php ----
+define('_MD_AM_EDITORS', 'Editorit');
+define('_MD_AM_SCEDITOR_TOOLBAR', 'SCEditorin työkalupalkin painikkeet');
+define('_MD_AM_SCEDITOR_TOOLBARDSC', 'SCEditorin työkalupalkissa näytettävät painikkeet. Ne säilyttävät vakiojärjestyksensä ja ryhmittelynsä; poista painikkeen valinta piilottaaksesi sen. mp3-painike näkyy vain, kun mp3-laajennus on käytössä textsanitizerin config.php-tiedostossa (xoops_data/configs/textsanitizer/).');
+define('_MD_AM_SCEDITOR_PLUGINS', 'SCEditorin liitännäiset');
+define('_MD_AM_SCEDITOR_PLUGINSDSC', 'Ladattavat valinnaiset SCEditor-liitännäiset: autosave (palauttaa lähettämättömän tekstin), autoyoutube (muuttaa liitetyt YouTube-linkit videoiksi), plaintext (liitä pelkkänä tekstinä), undo (kumoa/tee uudelleen -historia).');
+define('_MD_AM_SCEDITOR_EMOTICONS', 'Otetaanko hymiöt käyttöön SCEditorissa?');
+define('_MD_AM_SCEDITOR_EMOTICONSDSC', 'Näyttää hymiöpainikkeen ja muuttaa hymiökoodit kuviksi kirjoitettaessa. Hymiöt haetaan kohdasta Järjestelmä > Smilies.');
+define('_MD_AM_SCEDITOR_RESIZE', 'Sallitaanko SCEditorin koon muuttaminen?');
+define('_MD_AM_SCEDITOR_RESIZEDSC', 'Antaa käyttäjien muuttaa editorin kokoa vetämällä alareunasta.');
+define('_MD_AM_SCEDITOR_AUTOEXPAND', 'Kasvatetaanko SCEditoria sisällön mukana?');
+define('_MD_AM_SCEDITOR_AUTOEXPANDDSC', 'Tekee editorista automaattisesti korkeamman tekstin kasvaessa.');
+define('_MD_AM_SCEDITOR_SPELLCHECK', 'Otetaanko oikoluku käyttöön SCEditorissa?');
+define('_MD_AM_SCEDITOR_SPELLCHECKDSC', 'Käyttää selaimen oikolukua kirjoitettaessa.');
+define('_MD_AM_SCEDITOR_WIDTH', 'SCEditorin leveys');
+define('_MD_AM_SCEDITOR_WIDTHDSC', 'Oletusleveys, esimerkiksi 100% tai 600px. Moduuli, joka asettaa oman leveytensä, säilyttää sen.');
+define('_MD_AM_SCEDITOR_HEIGHT', 'SCEditorin korkeus');
+define('_MD_AM_SCEDITOR_HEIGHTDSC', 'Oletuskorkeus, esimerkiksi 400px. Moduuli, joka asettaa oman korkeutensa, säilyttää sen.');
+define('_MD_AM_SCEDITOR_DRAGDROPCAT', 'SCEditorin kuvien pudotusluokka');
+define('_MD_AM_SCEDITOR_DRAGDROPCATDSC', 'Sen kuvaluokan tunnus, joka vastaanottaa editoriin pudotetut tai liitetyt kuvat (katso Järjestelmä > Kuvat). 0 poistaa toiminnon käytöstä. Vain kirjautuneet käyttäjät, joilla on lupa lähettää kuvia kyseiseen luokkaan, voivat pudottaa kuvia.');
+
+// XOOPS 2.8.0
+define('_MD_AM_SAMESITE_LAX', 'Lax');
+define('_MD_AM_SAMESITE_STRICT', 'Strict');
+define('_MD_AM_SAMESITE_NONE', 'None');
+define('_MD_AM_MAILER_SMTP', 'SMTP');
+define('_MD_AM_MAILER_SMTPAUTH', 'SMTPAuth');
+define('_MD_AM_MAILER_QMAIL', 'qmail');
+define('_MD_AM_MODULE_THEME_SITE', '— Sivuston oletus —');

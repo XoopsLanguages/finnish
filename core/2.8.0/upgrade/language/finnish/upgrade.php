@@ -37,3 +37,6 @@ define('_CONTINUE', 'Jatka');
 define('XOOPS_ERROR_ENCOUNTERED', 'Virhe');
 define('XOOPS_ERROR_SEE_BELOW', 'Katso viestit alta.');
 define('_FILE_ACCESS_ERROR', 'Tiedostoa ei voitu käyttää %s');
+
+// ---- scaffolded for [finnish] from english/upgrade/language/english/upgrade.php ----
+define('_TOGGLE_NAVIGATION', 'Näytä tai piilota navigointi');

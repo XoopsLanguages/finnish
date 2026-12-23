@@ -43,3 +43,6 @@ define('_CM_COMNOCOM', 'Poista kommentit käytöstä');
 define('_CM_USER', 'Nimi');
 define('_CM_EMAIL', 'Sähköposti');
 define('_CM_URL', 'Verkkosivusto');
+
+// ---- scaffolded for [finnish] from english/htdocs/language/english/comment.php ----
+define('_CM_COMPOSTNG', 'Kommenttia ei voitu tallentaa.');

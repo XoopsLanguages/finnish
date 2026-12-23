@@ -48,3 +48,13 @@ define('_MB_SYSTEM_WAITING_CONTENT_DEPRECATED', "Estä \"Odottava sisältö\" on
 
 //2.7.1 backfilled translations
 define('_MB_SYSTEM_BLOCK_HEIGHT', 'Lohkon korkeus (rivit)');
+
+// XOOPS 2.8.0
+define('_MB_SYSTEM_LANGUAGE_SWITCHER', 'Kieli');
+define('_MB_SYSTEM_LANGUAGE_DISPLAY', 'Kielen näyttötapa');
+define('_MB_SYSTEM_LANGUAGE_FLAGS', 'Lippuruudukko');
+define('_MB_SYSTEM_LANGUAGE_BOTH', 'Liput ja omakieliset nimet');
+define('_MB_SYSTEM_LANGUAGE_NAMES', 'Vain omakieliset nimet');
+define('_MB_SYSTEM_LANGUAGE_DROPDOWN', 'Pudotusvalikko');
+define('_MB_SYSTEM_LANGUAGE_COLUMNS', 'Sarakkeet (1–12)');
+define('_MB_SYSTEM_LANGUAGE_SIZE', 'Lipun leveys pikseleinä (16–48)');

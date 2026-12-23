@@ -11,7 +11,7 @@ define('_AM_TH_AGENTTI', 'AGENT');
 define('_AM_TH_TYPE', 'Tyyppi');
 define('_AM_TH_DESCRIPTION', 'Kuvaus');
 define('_AM_TH_BADIPS','Huono IP-osoite<br><br><span style="font-weight:normal;">Kirjoita jokainen IP rivi<br>tyhjä tarkoittaa, että kaikki IP-osoitteet ovat sallittuja</span>');
-define('_AM_TH_GROUP1IPS','Sallitut IP-osoitteet ryhmälle=1<br><br><span style="font-weight:normal;">Kirjoita jokainen IP rivi.<br>192.168. tarkoittaa 192.168.*<br>tyhjä tarkoittaa, että kaikki IP:t ovat sallittuja</span>');
+define('_AM_TH_GROUP1IPS','Sallitut IP-osoitteet ryhmälle=1<br><br><span style="font-weight:normal;">Kirjoita yksi osoite tai etuliite riville. Etuliitteet päättyvät pisteeseen tai kaksoispisteeseen (192.168. tai 2001:db8:).<br>Sisällytä nykyinen IP-osoitteesi tai jätä tyhjäksi salliaksesi kaikki IP-osoitteet.</span>');
 define('_AM_LABEL_COMPACTLOG', 'Kompakti loki');
 define('_AM_BUTTON_COMPACTLOG', 'Tiivistä!');
 define('_AM_JS_COMPACTLOGCONFIRM', 'Kopioidut (IP,Tyyppi) tietueet poistetaan');
@@ -69,3 +69,6 @@ define('_AM_ADMINSTATS_LAST_HOUR', 'Viime tunti');
 
 //2.7.1 backfilled translations
 define('_AM_TH_AGENT', 'AGENT');
+
+// ---- scaffolded for [finnish] from english/htdocs/xoops_lib/modules/protector/language/english/admin.php ----
+define('_AM_MSG_GROUP1IPSINVALID', 'Kumpaakaan luetteloa ei tallennettu. Anna kelvolliset ryhmän 1 osoitteet tai etuliitteet, jotka sisältävät nykyisen IP-osoitteesi, tai jätä kenttä tyhjäksi salliaksesi kaikki IP-osoitteet.');

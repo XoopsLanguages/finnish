@@ -79,7 +79,7 @@ define('_MI_DEFAULT_NOTIFICATION_METHOD_PM', 'Yksityisviesti');
 define('_MI_SYSTEM_MENUS_ACTIVE', 'Ota valikkojärjestelmä käyttöön');
 define('_MI_SYSTEM_MENUS_ACTIVE_DESC', 'Ota käyttöön sisäänrakennettu valikonhallintajärjestelmä sivuston navigointia varten');
 
-//2.8.0
+// XOOPS 2.8.0
 define('_MI_SYSTEM_PREFERENCE_ACTIVE_LANGUAGES', 'Ota kielten hallinta käyttöön');
 define('_MI_SYSTEM_PREFERENCE_ACTIVE_LANGUAGES_DESC', 'Hallitse maa-asetustorekisteriä, kielipaketteja, kuntotarkistuksia ja sivuston käännösten ohituksia.');
 define('_MI_SYSTEM_BNAME14', 'Kielenvalitsin');

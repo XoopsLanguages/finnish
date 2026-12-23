@@ -124,3 +124,21 @@ define('_US_DESCRIPTIONMAX', 'Enimmäispituus: %s');
 // XOOPS 2.7.3
 define('_US_SURETOLOGOUT', 'Haluatko varmasti kirjautua ulos?');
 
+
+// ---- scaffolded for [finnish] from english/htdocs/language/english/user.php ----
+define('_US_PWDBADCHAR', 'Salasana sisältää merkin, jota ei voi käyttää.');
+define('_US_PWDTOOLONG', 'Salasana ylittää enimmäispituuden.');
+define('_US_FORGETDEVICES', 'Unohda muistetut laitteet');
+define('_US_FORGETDEVICES_CONFIRM', 'Estetäänkö kaikkia tämän tilin muistavia laitteita kirjautumasta automaattisesti? Jokainen niistä kysyy salasanaasi seuraavalla kerralla. Muilla laitteilla jo avoinna olevat istunnot pysyvät avoinna, kunnes ne päättyvät; vaihda salasanasi, jos haluat päättää nekin.');
+define('_US_FORGETDEVICES_DONE', 'Muistetut laitteesi on unohdettu. Jokainen niistä kysyy salasanaasi seuraavalla kerralla.');
+define('_US_FORGETDEVICES_FAILED', 'Muistettuja laitteitasi ei voitu unohtaa. Yritä myöhemmin uudelleen.');
+define('_US_REMEMBER_NOT_CLEARED', 'Tämän laitteen muistettua kirjautumista ei voitu tyhjentää palvelimella. Tilin omistaja voi estää sen tilin asetusten kohdasta ”Unohda muistetut laitteet”.');
+define('_US_LOGOUT_UNCONFIRMED', 'Tämä laite on kirjattu ulos, mutta sivusto ei voinut vahvistaa, että sen muistettu kirjautuminen peruutettiin. Jos epäilet evästeen kopioidun, käytä toimintoa ”Unohda muistetut laitteet” tai vaihda salasanasi.');
+define('_US_REMEMBER_NOT_SAVED', 'Olet kirjautunut sisään, mutta tätä laitetta ei voitu muistaa. Sinulta kysytään salasanaa seuraavalla kerralla.');
+
+// XOOPS 2.8.0
+define('_US_GROUP_ADMIN', 'Verkkovastaavat');
+define('_US_GROUP_USERS', 'Rekisteröityneet käyttäjät');
+define('_US_GROUP_ANONYMOUS', 'Nimettömät käyttäjät');
+define('_US_LANGUAGE', 'Kieli');
+define('_US_LANGUAGE_DESC', 'Valitse tilisi käyttämä kieli.');

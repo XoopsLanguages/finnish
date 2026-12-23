@@ -39,3 +39,9 @@ define('_XOOPS_EDITOR_SCEDITOR_WIDTH_PROMPT', 'Leveys:');
 define('_XOOPS_EDITOR_SCEDITOR_HEIGHT_PROMPT', 'Korkeus:');
 define('_XOOPS_EDITOR_SCEDITOR_WIKI', 'Wiki-linkki');
 define('_XOOPS_EDITOR_SCEDITOR_WIKI_PROMPT', 'Wiki-sivu:');
+
+// ---- scaffolded for [finnish] from english/htdocs/class/xoopseditor/sceditor/language/english.php ----
+define('_XOOPS_EDITOR_SCEDITOR_MP3', 'MP3-ääni');
+define('_XOOPS_EDITOR_SCEDITOR_MP3_PROMPT', 'MP3-URL (https://.../tiedosto.mp3):');
+define('_XOOPS_EDITOR_SCEDITOR_UPLOAD_FAILED', 'Kuvaa ei voitu lähettää:');
+define('_XOOPS_EDITOR_SCEDITOR_UPLOAD_TOOBIG', 'Kuva on suurempi kuin tämä kuvaluokka sallii.');

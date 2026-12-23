@@ -37,3 +37,33 @@ define('THEME_INBOX_LINK', 'Napsauta tätä nähdäksesi Saapuneet-kansiosi!');
 
 // Toolbar
 define('THEME_TOOLBAR_EDIT_THIS_BLOCK', 'Muokkaa tätä lohkoa');
+
+// XOOPS 2.8.0
+define('THEME_TOOLBAR_SHOW_BLOCK_EDIT', 'Lohkojen muokkaus');
+define('THEME_TOOLBAR_SETTINGS', 'Asetukset');
+define('THEME_TOOLBAR_SYSTEM_CONFIG', 'Järjestelmän määritykset');
+define('THEME_TOOLBAR_PREFERENCES', 'Asetukset');
+define('THEME_TOOLBAR_SYSTEM_MODULE', 'Järjestelmämoduuli');
+define('THEME_TOOLBAR_GENERAL_SETTINGS', 'Yleiset asetukset');
+define('THEME_TOOLBAR_MENUS', 'Valikot');
+define('THEME_TOOLBAR_LANGUAGES', 'Kielet');
+define('THEME_TOOLBAR_TOOLS', 'Työkalut');
+define('THEME_TOOLBAR_SYSTEM_OPTIONS', 'Järjestelmäasetukset');
+define('THEME_TOOLBAR_MODULES', 'Moduulit');
+define('THEME_TOOLBAR_BLOCKS', 'Lohkot');
+define('THEME_TOOLBAR_TEMPLATES', 'Mallit');
+define('THEME_TOOLBAR_MAINTENANCE', 'Ylläpitotoimet');
+define('THEME_TOOLBAR_DEBUGMODE', 'Virheenkorjaustila');
+define('THEME_TOOLBAR_THIS_MODULE', 'Tämä moduuli');
+define('THEME_TOOLBAR_USER_TOOLS', 'Käyttäjä');
+define('THEME_TOOLBAR_USERS', 'Käyttäjät');
+define('THEME_TOOLBAR_GROUPS', 'Ryhmät');
+define('THEME_TOOLBAR_RANKS', 'Arvot');
+define('THEME_TOOLBAR_FIND', 'Etsi');
+define('THEME_TOOLBAR_MAIL', 'Sähköposti');
+define('THEME_TOOLBAR_COMMENTS', 'Kommentit');
+define('THEME_TOOLBAR_IMAGE_TOOLS', 'Kuva');
+define('THEME_TOOLBAR_IMAGES', 'Kuvat');
+define('THEME_TOOLBAR_AVATARS', 'Avatarit');
+define('THEME_TOOLBAR_SMILIES', 'Hymiöt');
+define('THEME_TOOLBAR_BANNERS', 'Bannerit');

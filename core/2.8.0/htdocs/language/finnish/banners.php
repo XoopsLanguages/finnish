@@ -47,3 +47,8 @@ define('_BANNERS_NO_FLASH', '>Pahoittelemme, Flash (.swf) tiedostoja ei enää t
 
 //2.7.1 backfilled translations
 define('_BANNERS_LOGGEDOUT', 'Kirjauduttu ulos mainospaneelista');
+
+// ---- scaffolded for [finnish] from english/htdocs/language/english/banners.php ----
+define('_BANNERS_LOGOUT_CONFIRM', 'Kirjaudutaanko ulos bannerien asiakasalueelta?');
+define('_BANNERS_LOGGED_OUT', 'Olet kirjautunut ulos bannerien asiakasalueelta.');
+define('_BANNERS_SEND_STATS_CONFIRM', 'Lähetetäänkö bannerin %d tilastot tilisi sähköpostiosoitteeseen?');

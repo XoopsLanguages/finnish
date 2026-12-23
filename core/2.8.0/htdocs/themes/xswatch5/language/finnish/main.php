@@ -116,3 +116,7 @@ define('THEME_OL_MEMBERS', 'Jäsenet');
 define('THEME_OL_MEMBER', 'Jäsen');
 define('THEME_OL_GUESTS', 'Vieraat');
 define('THEME_OL_GUEST', 'Vieras');
+
+// XOOPS 2.8.0
+define('THEME_TOOLBAR_MENUS', 'Valikot');
+define('THEME_TOOLBAR_LANGUAGES', 'Kielet');

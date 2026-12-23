@@ -276,3 +276,11 @@ if (!defined('_TEXT_DIRECTION')) {
 if (!defined('_RTL')) {
     define('_RTL', _TEXT_DIRECTION === 'rtl' ? '1' : '0');
 }
+
+// ---- scaffolded for [finnish] from english/htdocs/language/english/global.php ----
+define('_SHOW_PASSWORD', 'Näytä salasana');
+define('_HIDE_PASSWORD', 'Piilota salasana');
+define('_XOBJ_ERR_LEVEL_UNREADABLE', 'Tiliä ei tallennettu: sen nykyistä tasoa ei voitu lukea. Yritä uudelleen.');
+define('_XOBJ_ERR_LEVEL_DEVICES', 'Tiliä ei aktivoitu: sen muistettuja laitteita ei voitu unohtaa. Yritä uudelleen.');
+define('_XOBJ_ERR_LEVEL_CHANGED', 'Tiliä ei tallennettu: joku muu muutti sen tasoa sillä välin. Lataa tili uudelleen ja yritä uudelleen.');
+define('_XOBJ_ERR_LEVEL_NOT_SAVED', 'Tiliä ei voitu tallentaa.');

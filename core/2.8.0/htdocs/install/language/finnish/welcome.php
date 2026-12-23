@@ -19,7 +19,7 @@ $content = '
 <h3>Vaatimukset</h3>
 <ul>
     <li>WWW Palvelin (<a href="https://www.apache.org/" rel="external">Apache</a>, <a href="https://www.nginx.com/" rel="external">NGINX</a>, IIS jne)</li>
-    <li><a href="https://www.php.net/" rel="external">PHP</a> 8.2 tai korkeampi, 8.4+ suositellaan</li>
+    <li><a href="https://www.php.net/" rel="external">PHP</a> 8.4 tai korkeampi, 8.5+ suositellaan</li>
     <li><a href="https://www.mysql.com/" rel="external">MySQL</a> 5.7.8 tai korkeampi, 8.4.5+ suositellaan </li>
 </ul>
 <h3>Ennen sinua install</h3>

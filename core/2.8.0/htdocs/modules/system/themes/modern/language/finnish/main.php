@@ -129,3 +129,7 @@ define('_MODERN_MOD_LINKS', 'Linkit');
 
 // -- Charts: Dataset Labels --
 define('_MODERN_ITEMS', 'Kohteet');
+
+// ---- scaffolded for [finnish] from english/htdocs/modules/system/themes/modern/language/english/main.php ----
+define('_MODERN_COMPOSER_ADVISORIES_NONE', 'Mikään julkaistu tietoturvatiedote ei koske asennettua versiota (tarkistettu Packagistilla).');
+define('_MODERN_COMPOSER_ADVISORIES_UNAVAILABLE', 'Tietoturvatiedotteiden tarkistus ei ole käytettävissä.');
