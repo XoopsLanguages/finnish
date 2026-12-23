@@ -2,7 +2,7 @@
 
 define('_AM_SYSTEM_LANGUAGES_FLAG', 'Lippu (valinnainen)');
 define('_AM_SYSTEM_LANGUAGES_FLAG_NONE', 'Automaattinen lippu (kielen perusteella)');
-define('_AM_SYSTEM_LANGUAGES_FLAG_HELP', 'Lippu määritetään automaattisesti. Valitse paikallinen PNG kuvista/lippuista ohittaaksesi sen tai tyhjennä tiedostonimi palauttaaksesi automaattisen valinnan.');
+define('_AM_SYSTEM_LANGUAGES_FLAG_HELP', 'Lippu määritetään automaattisesti. Valitse toinen kansiosta images/flags tai palaa valitsemalla automaattinen lippu.');
 define('_AM_SYSTEM_LANGUAGES_RESULTS_TITLE', 'Lataa tulokset');
 define('_AM_SYSTEM_LANGUAGES_RESULTS_INSTALLED', 'Ladattu ja asennettu');
 define('_AM_SYSTEM_LANGUAGES_RESULTS_DOWNLOADED', 'ZIP lähetetty selaimeen (ei asennettu)');
@@ -160,6 +160,8 @@ define('_AM_SYSTEM_LANGUAGES_BLOCK_RESULT', '%d lähdetiedostot päivitetty. Lä
 define('_AM_SYSTEM_LANGUAGES_BLOCK_CODE', 'Koodin esikatselu');
 define('_AM_SYSTEM_LANGUAGES_FILTER', 'Suodata kielen nimen tai koodin mukaan');
 define('_AM_SYSTEM_LANGUAGES_SELECTED', 'Valitut (mukaan lukien piilotetut rivit):');
+define('_AM_SYSTEM_LANGUAGES_BROWSER', 'Näytä uusille kävijöille heidän selaimensa kieli, jos se on otettu käyttöön täällä');
+define('_AM_SYSTEM_LANGUAGES_BROWSER_HELP', 'Muussa tapauksessa uudet kävijät näkevät oletuskielen. Kielilohko ja käyttäjäprofiilin kieli ovat aina etusijalla.');
 define('_AM_SYSTEM_LANGUAGES_CACHE_PURGE', 'Tyhjennä käännösvälimuisti');
 define('_AM_SYSTEM_LANGUAGES_CACHE_PURGE_TIPS', 'Päivitä käännökset manuaalisten muokkausten jälkeen. Tyhjentää myös kaiken renderoidun Smarty-lähtövälimuistin.');
 define('_AM_SYSTEM_LANGUAGES_CACHE_PURGED', 'Käännös ja renderöity Smarty-lähtövälimuistit tyhjennettiin.');
